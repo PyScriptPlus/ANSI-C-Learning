@@ -59,33 +59,5 @@ int main() {
 // \t for tab, \b for backspace, \" for the double quote and \\ for the backslash itself.
 // There is a complete list in Section 2.3 in (book ANSI C)
 
-/*
-Exercise 1-1. Run the ``hello, world'' program on your system. Experiment with leaving out
-parts of the program, to see what error messages you get. 
-*/
-/*
-#include <stdio.h>
-
-int main() {
-	
-	printf("Hello, world") // error: expected ‘;’ before ‘return’ 
-
-	return 0;
-}
-*/
-
-/*
-Exercise 1-2. Experiment to find out what happens when prints's argument string contains
-\c, where c is some character not listed above.
-*/
-#include <stdio.h>
-
-int main() {
-	
-	printf("Hello, world\a"); // Alert 
-	printf("Hello, world\k"); // Warning: unknown escape sequence: ‘\k’
-
-	return 0;
-}
 // I have included an image in the `Chapter-01/img` folder regarding this escape sequence.
 // Escape_sequence.png
